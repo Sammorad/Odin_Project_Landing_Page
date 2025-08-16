@@ -1,0 +1,175 @@
+
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.header{
+    display: flex;
+    justify-content: space-around;
+    color: #e5e7eb; 
+    
+
+}
+ul{
+    display: flex;
+    list-style-type: none;
+    gap: 16px;
+    
+}
+
+li{
+    font-size: 18px;
+}
+.first-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 48px;
+    padding: 0 48px;
+    
+    color: #F9FAF8;
+
+}
+.text1{
+    font-size: 48px;
+    font-weight: 900;
+    
+    
+}
+.first{
+    background-color: #1f2937;
+}
+.logo{
+    font-size: 24px;
+    color: #F9FAF8;
+}
+.image{
+    width: 450px;
+    height: 250px;
+    background: grey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.text1-container{
+   display: flex;
+   flex-direction: column;
+   max-width: 450px;
+   gap: 16px;   
+}
+.second{
+    background-color: white;
+}
+.third {
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    
+}
+.button1{
+    align-self: self-start;
+    color: white;
+    padding: 8px 32px;
+    background-color: #1F85DE;
+    border-radius: 8px;
+    font-size: 16px;
+
+    margin: 0px 0px 32px 0px;
+    cursor: pointer;
+
+}
+.second{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+.box{
+    width: 100px;
+    height: 130px;
+    border: 2px solid #1F85DE;
+    border-radius: 12px;
+    
+
+}
+
+.secondcontain{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    
+}
+
+.sectext{
+    display: flex;
+    flex-direction: column;
+    max-width: 150px;
+    text-align: center;
+
+    
+}
+.third-container{
+    display: flex;
+    flex-direction: column;
+    width: 800px;
+    
+    padding-bottom: 8px;
+}
+
+.third-text01{
+    font-size: 36px ;
+    font-style: italic;
+    color: #1f2937;
+    
+    
+}
+.third-text02{
+    text-align: right;
+    margin-top: 0px;
+    margin-bottom: 16px;
+}
+
+.forth-container{
+    background-color: #1F85DE;
+    width: 900px;
+    margin-top: 48px;
+    margin-bottom: 48px;
+    border-radius: 10px;
+    
+}
+.forth-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.forth{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+.forth-header{
+    margin: 16px 48px 0px 32px;
+}
+.forth-text{
+    margin: 0px 48px 32px 32px;
+}
+
+.last-button {
+    background-color: #1F85DE;
+    color: white;
+    margin-right: 32px;
+    border-radius: 8px;
+    border: 1px solid white;
+    padding: 8px 32px ;
+
+}
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1f2937;
+    padding: 16px;
+    color: white;
+}
